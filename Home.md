@@ -1,1 +1,1 @@
-Welcome to the pawnshop wiki!
+[[Wireframes/LandingPage.png]]

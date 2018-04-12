@@ -5,5 +5,5 @@
 [[Wireframes/NewGamePopUp.png]]
 [[Wireframes/PasswordRequest.png]]
 [[Wireframes/QuitPopUp.png]]
-[[Wireframes/UserDashboard.png]]
+[[Wireframes/User%20Dashboard.png]]
 [[Wireframes/WhiteorBlack.png]]

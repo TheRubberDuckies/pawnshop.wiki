@@ -1,2 +1,1 @@
-[[Wireframes/LandingPage.png]]
-[[Wireframes/Dashboard.png]]
+[[Wireframes/PAWNSHOP.png]]
